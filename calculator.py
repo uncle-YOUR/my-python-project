@@ -1,10 +1,12 @@
 def add(a, b):
-    # 返回两个参数的和
-    pass
+    return a + b
 
+def sub(a, b):
+    return a - b
 
-def multiply(a, b):
-    # 返回两个参数的积
-    pass
+def mul(a, b):
+    return a * b
 
-# github actions实验
+def div(a, b):
+    return a / b
+
